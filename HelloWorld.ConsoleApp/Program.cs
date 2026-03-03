@@ -4,6 +4,6 @@ Console.WriteLine("Professores: Tiago e Rech");
 Console.WriteLine("------------------------------------------------");
 
 Console.WriteLine("Digite ENTER para continuar...");
-Console.ReadLine();
+Console.ReadLine(); //Comentário
 
 Console.WriteLine("Fim do Programa!");
